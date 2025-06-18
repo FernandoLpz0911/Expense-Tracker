@@ -42,15 +42,24 @@ def list_expenses():
         total += e['amount']
     print(f"\n💰 Total Spent: ${total:.2f}")
 
+def filter_by_category():
+    category = input("Enter category to filter: ").lower()
+    expenses = load_expenses()
+    filter = [e for e in expenses if e['category'].lower() == category]
+    for e in filter:
+        print(f"{e['date']} - {e['category']} - ${e['amount']:.2f}")
+
 def main():
     while True:
-        print("\n1. Add Expense\n2. View Expenses\n3. Exit")
+        print("\n1. Add Expense\n2. View Expenses\n3. Filter By Category\n4. Exit")
         choice = input("Choose an option: ")
         if choice == "1":
             add_expense()
         elif choice == "2":
             list_expenses()
         elif choice == "3":
+            filter_by_category()
+        elif choice == "4":
             break
         else:
             print("Invalid choice.")

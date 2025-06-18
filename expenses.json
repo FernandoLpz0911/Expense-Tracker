@@ -3,5 +3,25 @@
     "amount": 300.0,
     "category": "",
     "date": "2025-06-18"
+  },
+  {
+    "amount": 300.0,
+    "category": "X",
+    "date": "2025-06-18"
+  },
+  {
+    "amount": 400.0,
+    "category": "X",
+    "date": "2025-06-18"
+  },
+  {
+    "amount": 200.0,
+    "category": "C",
+    "date": "2025-06-18"
+  },
+  {
+    "amount": 800.0,
+    "category": "P",
+    "date": "2025-06-18"
   }
 ]
